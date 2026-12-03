@@ -10,7 +10,7 @@
 
 ## 前置条件与步骤
 
-1. 按[运行说明](README.md#运行)启动课程 12306，无需登录。
+1. 按[运行说明](https://github.com/Roxxxannee/CS3604-software-testing/blob/team-01-roxy-tests/applications/12306/test/team-01/roxy/roxy-test-summary.md#手工复现环境)启动课程 12306，无需登录。
 2. 搜索 Shanghai 至 Beijing，出发日期选 `2026-07-21`。确认有 K1003、G1001、G1002，发车时间分别为 `00:30`、`08:00`、`13:00`。
 3. 用鼠标连续点击两次 **Departure Time**。第一次得到升序，第二次得到降序。
 4. 刷新结果页，用 Tab 将焦点移到 **Departure Time**。只按 Enter 一次，确认列表为 `K1003 → G1001 → G1002`。

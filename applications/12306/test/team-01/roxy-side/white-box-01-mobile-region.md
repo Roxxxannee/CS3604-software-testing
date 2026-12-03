@@ -10,7 +10,7 @@
 
 ## 前置条件与步骤
 
-1. 按[运行说明](README.md#运行)启动干净实例。用本地种子账号 `profile_mobile_update_user` 和密码 `Password123!` 登录。
+1. 按[运行说明](https://github.com/Roxxxannee/CS3604-software-testing/blob/team-01-roxy-tests/applications/12306/test/team-01/roxy/roxy-test-summary.md#手工复现环境)启动干净实例。用本地种子账号 `profile_mobile_update_user` 和密码 `Password123!` 登录。
 2. 进入 **My 12306 → Personal → Verify mobile number**。保持 Region code 为 `(+86)`，输入 `13800000031` 和正确密码，点击 **Determine**。确认成功且旧号码栏变为 `(+86) 138****0031`。
 3. 更改 Region code 为 `(+852)`，输入八位号码 `55551234` 和同一密码，点击 **Determine**，等待反馈。
 4. 记录反馈和旧号码栏。若页面允许保存，刷新页面检查显示的区号。

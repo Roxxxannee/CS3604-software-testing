@@ -10,7 +10,7 @@
 
 ## 前置条件与步骤
 
-1. 按[运行说明](README.md#运行)启动干净实例。用本地账号 `passenger_manager_user` 和密码 `Password123!` 登录，打开 **My 12306 → Information management → My Passengers**。
+1. 按[运行说明](https://github.com/Roxxxannee/CS3604-software-testing/blob/team-01-roxy-tests/applications/12306/test/team-01/roxy/roxy-test-summary.md#手工复现环境)启动干净实例。用本地账号 `passenger_manager_user` 和密码 `Password123!` 登录，打开 **My 12306 → Information management → My Passengers**。
 2. 使用 **Add new passengers** 新增 `Side Batch Control`。护照号填 `R26080331`，国籍 China，有效期 `2028-12-31`，出生日期 `1999-02-20`，性别 Male，类型 Adult，邮箱 `added.passenger@example.com`，手机号 `13800000043`。
 3. 搜索 `R26080331`，点击表头 **All**，确认该行的复选框被选中。
 4. 搜索账户本人护照 `P20260039`，确认只有本人一行且没有行复选框。
