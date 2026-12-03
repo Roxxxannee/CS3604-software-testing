@@ -12,7 +12,7 @@
 
 ## 前置条件与复现步骤
 
-1. 按[环境说明](README.md#手工复现环境)启动干净实例。用本地种子账号 `orders_upcoming_user` 和密码 `Password123!` 登录。
+1. 按[环境说明](roxy-test-summary.md#手工复现环境)启动干净实例。用本地种子账号 `orders_upcoming_user` 和密码 `Password123!` 登录。
 2. 进入 **My 12306 → Information management → My Passengers → Add new passengers**。新增乘客 `Maya O'Neil`，国籍 China，护照号 `R20267601`，有效期 `2027-12-31`，出生日期 `2000-01-15`，性别 Female，类型 Adult，邮箱 `passenger@example.com`，手机号 `13800000040`。
 3. 回到首页，搜索 Shanghai 至 Beijing、`2026-07-22`。在 G1001 点 **Book**，为该乘客选 **Business-class seat**，依次点击 **Place order → Confirm → Pay**。
 4. 进入 **My 12306 → Order center → Ticket orders → Upcoming trips**。选 **Search by departure date**，开始和结束日期都填 `2026-07-22`。在订单关键词框中填 `Neil` 并点击 **Search**，确认 G1001 和乘客姓名出现。
@@ -23,4 +23,4 @@
 - **预期**　`O'Neil` 命中乘客姓名，显示这笔 G1001 订单。参考判定来自 REQ-5.4.3 的姓名子串匹配和日期交集。
 - **实际**　显示 `Please enter a valid search condition.`，列表仍保留上一次搜索的空结果。同一日期输入 `Neil` 可以找到该订单。
 
-[失败截图](assets/roxy-01-apostrophe.png) · [自动化运行命令](README.md#自动化复现)
+[失败截图](assets/roxy-01-apostrophe.png) · [自动化运行命令](roxy-test-summary.md#自动化复现)

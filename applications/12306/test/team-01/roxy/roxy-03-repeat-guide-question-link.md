@@ -22,4 +22,4 @@
 - **预期**　Ticketing 仍为选中分类，浏览器再次把问题标题滚入视口。
 - **实际**　Ticketing 仍为选中分类，但第二次点击没有重新定位。标题仍在视口下方。自动化初次复现中，标题上沿约为 699 px，视口高 600 px。
 
-[失败截图](assets/roxy-03-guide-anchor.png) · [自动化运行命令](README.md#自动化复现)
+[失败截图](assets/roxy-03-guide-anchor.png) · [自动化运行命令](roxy-test-summary.md#自动化复现)
